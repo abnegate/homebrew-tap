@@ -4,20 +4,20 @@
 class Claudear < Formula
   desc "High-performance watcher service that monitors issue trackers and spawns Claude Code agents to own resolution"
   homepage "https://github.com/appwrite/claudear"
-  version "0.57.9"
+  version "0.57.10"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/appwrite/claudear/releases/download/v0.57.9/claudear-macos-arm64.tar.gz"
-      sha256 "c56a0c40ae1aa139acfae5fd772966d57b0d8c0e16ef5f46e0a0344c541d6023"
+      url "https://github.com/appwrite/claudear/releases/download/v0.57.10/claudear-macos-arm64.tar.gz"
+      sha256 "e060a1784e8347d2db019d07b1db2593ee4b95ab3170e7089889c67c6ec8333f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/appwrite/claudear/releases/download/v0.57.9/claudear-linux-amd64.tar.gz"
-      sha256 "7478273527b55b136fed5b4802f589121972c973e2e13feb15b31367884540b7"
+      url "https://github.com/appwrite/claudear/releases/download/v0.57.10/claudear-linux-amd64.tar.gz"
+      sha256 "1d245774078ec5188b9af7cd0d5f322aeef5d4e6a75b80bd152c91712e0525d3"
     end
   end
 
